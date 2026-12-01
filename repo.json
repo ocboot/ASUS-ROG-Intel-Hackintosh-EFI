@@ -1,0 +1,71 @@
+{
+  "repo": "ASUS-ROG-Intel-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Laptop",
+  "display_name": "ASUS ROG Intel",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for ASUS ROG Intel (7 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "intel",
+    "asus",
+    "rog"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/Intel/ASUS/ROG/GL552JX FX50J JK ZX50J",
+      "slug": "asus-rog-gl552jx-fx50j-jk-zx50j-efi",
+      "title_en": "ASUS ROG GL552JX FX50J JK ZX50J",
+      "folder": "ASUS-ROG-GL552JX-FX50J-JK-ZX50J",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ASUS/ROG/GL552VW VX FX-PRO ZX50VW N552VW",
+      "slug": "asus-rog-gl552vw-vx-fx-pro-zx50vw-n552vw-efi",
+      "title_en": "ASUS ROG GL552VW VX FX-PRO ZX50VW N552VW",
+      "folder": "ASUS-ROG-GL552VW-VX-FX-PRO-ZX50VW-N552VW",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ASUS/ROG/GL553VD FX53VD ZX53VD GL753VD FX73VD",
+      "slug": "asus-rog-gl553vd-fx53vd-zx53vd-gl753vd-fx73vd-efi",
+      "title_en": "ASUS ROG GL553VD FX53VD ZX53VD GL753VD FX73VD",
+      "folder": "ASUS-ROG-GL553VD-FX53VD-ZX53VD-GL753VD-FX73VD",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ASUS/ROG/Strix G15-G512",
+      "slug": "asus-rog-strix-g15-g512-efi",
+      "title_en": "ASUS ROG Strix G15-G512",
+      "folder": "ASUS-ROG-Strix-G15-G512",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ASUS/ROG/ROG Strix G531 G731",
+      "slug": "asus-rog-strix-g531-g731-efi",
+      "title_en": "ASUS ROG Strix G531 G731",
+      "folder": "ASUS-ROG-Strix-G531-G731",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ASUS/ROG/Strix Scar GL503GE GL703GE",
+      "slug": "asus-rog-strix-scar-gl503ge-gl703ge-efi",
+      "title_en": "ASUS ROG Strix Scar GL503GE GL703GE",
+      "folder": "ASUS-ROG-Strix-Scar-GL503GE-GL703GE",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ASUS/ROG/ZX60VM FX502VM GL502VS GTX-1060",
+      "slug": "asus-rog-zx60vm-fx502vm-gl502vs-gtx-1060-efi",
+      "title_en": "ASUS ROG ZX60VM FX502VM GL502VS GTX-1060",
+      "folder": "ASUS-ROG-ZX60VM-FX502VM-GL502VS-GTX-1060",
+      "version": "1.0.8"
+    }
+  ]
+}
